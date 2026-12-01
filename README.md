@@ -7,6 +7,7 @@
 - 8道合成任务，覆盖推理、编程、工具调用和文档证据分析。
 - 质量按100分评分；回答质量与用时分开排名。
 - 提供复核规则、结果模板，以及离线校验和报告脚本。
+- 可选离线复评、冷热运行汇总和历史基线比较；输入数据由使用者准备。
 
 这是测评方法和结果工具，不负责启动模型或搭建执行环境。测评时需要已有的本地模型接口；编程任务还需要隔离执行环境。工具脚本只校验结果并生成报告。
 
@@ -49,4 +50,6 @@ python3 local-model-benchmark/scripts/report.py report run-a.json run-b.json --o
 
 公开题库版本为 `public-synthetic-1`，任务材料均为虚构内容。它适合对照同一版本和合同下的结果，不代表通用能力总榜。示例模板中的模型和硬件值仅供填写格式参考。离线测试验证的是报告工具，不代表模型运行、代码隔离或真实业务安全已经验证。
 
-版本：`1.1.1`。技术说明见 [TECHNICAL_NOTES.md](TECHNICAL_NOTES.md)。
+离线复评及历史比较的格式和命令见 [review-tools.md](local-model-benchmark/references/review-tools.md)。复评工具支持精确匹配和人工复核标记，不能自动评价开放答案；性能数据须由运行器提供。
+
+版本：`1.2.0`。技术说明见 [TECHNICAL_NOTES.md](TECHNICAL_NOTES.md)。

@@ -1,8 +1,8 @@
 {
-  "package_version": "1.1.1",
+  "package_version": "1.2.0",
   "question_set_version": "public-synthetic-1",
   "material_origin": "synthetic_tasks",
-  "validation": "23 offline regression tests previously passed; no model or benchmark changes in this revision.",
+  "validation": "28 offline tests passed; no live model run.",
   "files": [
     {
       "file": ".gitignore",
@@ -11,23 +11,33 @@
     },
     {
       "file": "DEVELOPMENT_PROGRESS.md",
-      "sha256": "4da14035bf3b1cf89220d8413be87e522e9d45f20f1da767681495eabb803e4a",
-      "bytes": 478
+      "sha256": "7a11c73a3c7eb27ec249cfc87d39bbf0a920969b387f48997f7e725c3b943ff4",
+      "bytes": 649
     },
     {
       "file": "README.md",
-      "sha256": "e426ebec2c7655024610de2087c25190c334eff73b07fb73d8cf463e458c8ace",
-      "bytes": 2752
+      "sha256": "e829c11dfe4c3a37ccb85649137891a2364df6d6200a8d019f25ff6010533b90",
+      "bytes": 3095
     },
     {
       "file": "TECHNICAL_NOTES.md",
-      "sha256": "bbbbeb02d393c5e9869661f693bcf3a2a5347bf68275a2bb736458b5e4f8c566",
-      "bytes": 1948
+      "sha256": "100c54d55eafcc9178bf6d62fd0e37542eefc95beada6aee599a44c5f961d494",
+      "bytes": 2498
+    },
+    {
+      "file": "tests/test_report.py",
+      "sha256": "c7ead38f5cd73110a33ae6c580edc2484a62a2377239490d760e35957d77d8fa",
+      "bytes": 8779
+    },
+    {
+      "file": "tests/test_review.py",
+      "sha256": "09fa050ed273ed18c183ff4103c37052ef55e4ddfd5d34a074911bb044014c92",
+      "bytes": 4149
     },
     {
       "file": "local-model-benchmark/SKILL.md",
-      "sha256": "49e62ce24281af26c5973e7ded62ef9f859892a14999073d8ca9d51530165f0a",
-      "bytes": 2160
+      "sha256": "511a0c81fb0bdbe66243aa9eed4f2a002d49d38e741bf66dff2f5c13c62c958f",
+      "bytes": 2481
     },
     {
       "file": "local-model-benchmark/agents/openai.yaml",
@@ -43,6 +53,26 @@
       "file": "local-model-benchmark/examples/synthetic-tasks.json",
       "sha256": "5bd2ac3d63cac775656ddb8245daa4bcc85b8ae61aaaa2afa0d09ee6c0346608",
       "bytes": 4874
+    },
+    {
+      "file": "local-model-benchmark/examples/evidence-demo.json",
+      "sha256": "4ec307fad0aaa3545ddaef5695dd853858390e0f15e846f54ae5094f686d07d3",
+      "bytes": 223
+    },
+    {
+      "file": "local-model-benchmark/examples/rules-demo.json",
+      "sha256": "7bfc792922cb2116fa88d1f99954e8762d43a699488e46ec975788e7111543b4",
+      "bytes": 234
+    },
+    {
+      "file": "local-model-benchmark/examples/performance-demo.json",
+      "sha256": "a39755717a072a3deb96d94bb22787a106ab36af53e2f24de5016782226de293",
+      "bytes": 627
+    },
+    {
+      "file": "local-model-benchmark/examples/baseline-demo.json",
+      "sha256": "c8615fb176dc9f764aa9370b79d3894ce79a0a1964afba9a2f77548a95385a7e",
+      "bytes": 415
     },
     {
       "file": "local-model-benchmark/references/evaluator.md",
@@ -70,6 +100,11 @@
       "bytes": 3513
     },
     {
+      "file": "local-model-benchmark/references/review-tools.md",
+      "sha256": "3a8ca6a98fe0fb051757000ee959085669ffa712bdec5f4018550684d664864a",
+      "bytes": 3395
+    },
+    {
       "file": "local-model-benchmark/scripts/path_guard.py",
       "sha256": "69acf8421ea7b61da63e51f80b736c9753a341af8f4735cbdb58b9da5effca74",
       "bytes": 1665
@@ -80,9 +115,9 @@
       "bytes": 11029
     },
     {
-      "file": "tests/test_report.py",
-      "sha256": "c7ead38f5cd73110a33ae6c580edc2484a62a2377239490d760e35957d77d8fa",
-      "bytes": 8779
+      "file": "local-model-benchmark/scripts/review.py",
+      "sha256": "8476a49d0b78400dce67f657b9a278e717c4f126261320767e2153d55240b150",
+      "bytes": 7772
     }
   ]
 }

@@ -1,0 +1,1 @@
+{"schema":"local-benchmark-rules-1","version":"demo-1","tasks":{"demo-zh":{"mode":"exact","expected":"通过","max_score":1},"demo-en":{"mode":"exact","expected":"approved","max_score":1},"demo-open":{"mode":"manual","max_score":1}}}

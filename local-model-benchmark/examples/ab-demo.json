@@ -1,0 +1,324 @@
+{
+  "schema": "local-benchmark-ab-1",
+  "data_kind": "demo",
+  "contract": {
+    "feature": "example-acceleration",
+    "engine_version": "synthetic-0",
+    "model_fingerprint": "synthetic-fingerprint",
+    "quantization": "synthetic-q",
+    "hardware_id": "demo-device",
+    "timing_definition": "demo-v1",
+    "thinking_mode": "off",
+    "cache_policy": "cold_no_hit",
+    "max_output_tokens": 256,
+    "context_tokens": 32768,
+    "temperature": 0
+  },
+  "runs": [
+    {
+      "run_id": "code-0-off",
+      "task": "code",
+      "pair": "0",
+      "arm": "off",
+      "input_id": "demo-input-0",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "off",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-0-off"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 2.0,
+      "total_seconds": 2.4
+    },
+    {
+      "run_id": "code-0-on",
+      "task": "code",
+      "pair": "0",
+      "arm": "on",
+      "input_id": "demo-input-0",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "on",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-0-on"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 1.0,
+      "total_seconds": 1.4,
+      "acceptance_pct": 70
+    },
+    {
+      "run_id": "code-1-on",
+      "task": "code",
+      "pair": "1",
+      "arm": "on",
+      "input_id": "demo-input-1",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "on",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-1-on"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 1.0,
+      "total_seconds": 1.4,
+      "acceptance_pct": 70
+    },
+    {
+      "run_id": "code-1-off",
+      "task": "code",
+      "pair": "1",
+      "arm": "off",
+      "input_id": "demo-input-1",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "off",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-1-off"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 2.0,
+      "total_seconds": 2.4
+    },
+    {
+      "run_id": "code-2-off",
+      "task": "code",
+      "pair": "2",
+      "arm": "off",
+      "input_id": "demo-input-2",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "off",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-2-off"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 2.0,
+      "total_seconds": 2.4
+    },
+    {
+      "run_id": "code-2-on",
+      "task": "code",
+      "pair": "2",
+      "arm": "on",
+      "input_id": "demo-input-2",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "on",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-2-on"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 1.0,
+      "total_seconds": 1.4,
+      "acceptance_pct": 70
+    },
+    {
+      "run_id": "code-3-on",
+      "task": "code",
+      "pair": "3",
+      "arm": "on",
+      "input_id": "demo-input-3",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "on",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-3-on"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 1.0,
+      "total_seconds": 1.4,
+      "acceptance_pct": 70
+    },
+    {
+      "run_id": "code-3-off",
+      "task": "code",
+      "pair": "3",
+      "arm": "off",
+      "input_id": "demo-input-3",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "off",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-3-off"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 2.0,
+      "total_seconds": 2.4
+    },
+    {
+      "run_id": "code-4-off",
+      "task": "code",
+      "pair": "4",
+      "arm": "off",
+      "input_id": "demo-input-4",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "off",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-4-off"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 2.0,
+      "total_seconds": 2.4
+    },
+    {
+      "run_id": "code-4-on",
+      "task": "code",
+      "pair": "4",
+      "arm": "on",
+      "input_id": "demo-input-4",
+      "status": "completed",
+      "quality": "pass",
+      "runtime": {
+        "state": "on",
+        "kind": "engine_telemetry",
+        "evidence_id": "demo-evidence-4-on"
+      },
+      "resource": {
+        "preflight": "pass",
+        "competing_workload": false,
+        "free_memory_bytes": 15000000000,
+        "gpu_util_pct": 2,
+        "swap_bytes": 0
+      },
+      "thinking_mode": "off",
+      "max_output_tokens": 256,
+      "cache_hit_tokens": 0,
+      "input_tokens": 512,
+      "output_tokens": 100,
+      "ttft_seconds": 0.4,
+      "prefill_seconds": 0.3,
+      "decode_seconds": 1.0,
+      "total_seconds": 1.4,
+      "acceptance_pct": 70
+    }
+  ]
+}

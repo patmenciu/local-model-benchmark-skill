@@ -9,6 +9,8 @@
 - 提供复核规则、结果模板，以及离线校验和报告脚本。
 - 可选离线复评、冷热运行汇总和历史基线比较；输入数据由使用者准备。
 
+- 新增运行时功能 A/B 对照：验证开关证据、资源与缓存是否可比，按任务分别汇总。详见 [A/B 测评方法](local-model-benchmark/references/ab-method.md)。
+
 这是测评方法和结果工具，不负责启动模型或搭建执行环境。测评时需要已有的本地模型接口；编程任务还需要隔离执行环境。工具脚本只校验结果并生成报告。
 
 ## 下载与安装
@@ -52,4 +54,4 @@ python3 local-model-benchmark/scripts/report.py report run-a.json run-b.json --o
 
 离线复评及历史比较的格式和命令见 [review-tools.md](local-model-benchmark/references/review-tools.md)。复评工具支持精确匹配和人工复核标记，不能自动评价开放答案；性能数据须由运行器提供。
 
-版本：`1.2.0`。技术说明见 [TECHNICAL_NOTES.md](TECHNICAL_NOTES.md)。
+版本：`1.3.0`。技术说明见 [TECHNICAL_NOTES.md](TECHNICAL_NOTES.md)。

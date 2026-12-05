@@ -1,8 +1,8 @@
 {
-  "package_version": "1.2.0",
+  "package_version": "1.3.0",
   "question_set_version": "public-synthetic-1",
   "material_origin": "synthetic_tasks",
-  "validation": "28 offline tests passed; no live model run.",
+  "validation": "40 offline tests passed; no live model run.",
   "files": [
     {
       "file": ".gitignore",
@@ -11,33 +11,23 @@
     },
     {
       "file": "DEVELOPMENT_PROGRESS.md",
-      "sha256": "7a11c73a3c7eb27ec249cfc87d39bbf0a920969b387f48997f7e725c3b943ff4",
-      "bytes": 649
+      "sha256": "5e11f0eb6b95ff62993b53d69702056741f4e3cdd230abc6d9bd4f7b0116e0d5",
+      "bytes": 818
     },
     {
       "file": "README.md",
-      "sha256": "e829c11dfe4c3a37ccb85649137891a2364df6d6200a8d019f25ff6010533b90",
-      "bytes": 3095
+      "sha256": "39c92340f94cfd50518210d9545093104fbf6981efa3c54a3d8ed095550cab1d",
+      "bytes": 3284
     },
     {
       "file": "TECHNICAL_NOTES.md",
-      "sha256": "100c54d55eafcc9178bf6d62fd0e37542eefc95beada6aee599a44c5f961d494",
-      "bytes": 2498
-    },
-    {
-      "file": "tests/test_report.py",
-      "sha256": "c7ead38f5cd73110a33ae6c580edc2484a62a2377239490d760e35957d77d8fa",
-      "bytes": 8779
-    },
-    {
-      "file": "tests/test_review.py",
-      "sha256": "09fa050ed273ed18c183ff4103c37052ef55e4ddfd5d34a074911bb044014c92",
-      "bytes": 4149
+      "sha256": "04732af744411714e4bb5a3695dbd3edb0a8a2bc9bdc292105de1ea63b249b24",
+      "bytes": 2769
     },
     {
       "file": "local-model-benchmark/SKILL.md",
-      "sha256": "511a0c81fb0bdbe66243aa9eed4f2a002d49d38e741bf66dff2f5c13c62c958f",
-      "bytes": 2481
+      "sha256": "f1b0531b1a8fe9c9b0182fe336a543891aa5e1ba0777d6cdfc04259eed3f33c4",
+      "bytes": 2705
     },
     {
       "file": "local-model-benchmark/agents/openai.yaml",
@@ -45,14 +35,14 @@
       "bytes": 287
     },
     {
-      "file": "local-model-benchmark/examples/result-template.json",
-      "sha256": "25ba4913cd214765aa25366d203ab0a621cef1d18d104c4ad3bbc8b4826799dd",
-      "bytes": 1464
+      "file": "local-model-benchmark/examples/ab-demo.json",
+      "sha256": "75b0e7407eddf5b359f152090ed6b0077507d8f1110b82cac9d96c70e8e62e63",
+      "bytes": 8313
     },
     {
-      "file": "local-model-benchmark/examples/synthetic-tasks.json",
-      "sha256": "5bd2ac3d63cac775656ddb8245daa4bcc85b8ae61aaaa2afa0d09ee6c0346608",
-      "bytes": 4874
+      "file": "local-model-benchmark/examples/baseline-demo.json",
+      "sha256": "c8615fb176dc9f764aa9370b79d3894ce79a0a1964afba9a2f77548a95385a7e",
+      "bytes": 415
     },
     {
       "file": "local-model-benchmark/examples/evidence-demo.json",
@@ -60,19 +50,29 @@
       "bytes": 223
     },
     {
-      "file": "local-model-benchmark/examples/rules-demo.json",
-      "sha256": "7bfc792922cb2116fa88d1f99954e8762d43a699488e46ec975788e7111543b4",
-      "bytes": 234
-    },
-    {
       "file": "local-model-benchmark/examples/performance-demo.json",
       "sha256": "a39755717a072a3deb96d94bb22787a106ab36af53e2f24de5016782226de293",
       "bytes": 627
     },
     {
-      "file": "local-model-benchmark/examples/baseline-demo.json",
-      "sha256": "c8615fb176dc9f764aa9370b79d3894ce79a0a1964afba9a2f77548a95385a7e",
-      "bytes": 415
+      "file": "local-model-benchmark/examples/result-template.json",
+      "sha256": "25ba4913cd214765aa25366d203ab0a621cef1d18d104c4ad3bbc8b4826799dd",
+      "bytes": 1464
+    },
+    {
+      "file": "local-model-benchmark/examples/rules-demo.json",
+      "sha256": "7bfc792922cb2116fa88d1f99954e8762d43a699488e46ec975788e7111543b4",
+      "bytes": 234
+    },
+    {
+      "file": "local-model-benchmark/examples/synthetic-tasks.json",
+      "sha256": "5bd2ac3d63cac775656ddb8245daa4bcc85b8ae61aaaa2afa0d09ee6c0346608",
+      "bytes": 4874
+    },
+    {
+      "file": "local-model-benchmark/references/ab-method.md",
+      "sha256": "003489c3f877a1d949121dd055d86419e0df65091d08acf1284d0b6570245c42",
+      "bytes": 5074
     },
     {
       "file": "local-model-benchmark/references/evaluator.md",
@@ -90,6 +90,11 @@
       "bytes": 2787
     },
     {
+      "file": "local-model-benchmark/references/review-tools.md",
+      "sha256": "3a8ca6a98fe0fb051757000ee959085669ffa712bdec5f4018550684d664864a",
+      "bytes": 3395
+    },
+    {
       "file": "local-model-benchmark/references/runtime-metadata.md",
       "sha256": "2a3d0938e15610b0df86754e9ea860a72ae05f1211e7044cf43a785b581b9346",
       "bytes": 2987
@@ -100,9 +105,9 @@
       "bytes": 3513
     },
     {
-      "file": "local-model-benchmark/references/review-tools.md",
-      "sha256": "3a8ca6a98fe0fb051757000ee959085669ffa712bdec5f4018550684d664864a",
-      "bytes": 3395
+      "file": "local-model-benchmark/scripts/ab.py",
+      "sha256": "3e23eb4e721e50c4ad00f447ba55bf5dd19171acbe830152d332c846e2fb6a8a",
+      "bytes": 10304
     },
     {
       "file": "local-model-benchmark/scripts/path_guard.py",
@@ -118,6 +123,21 @@
       "file": "local-model-benchmark/scripts/review.py",
       "sha256": "8476a49d0b78400dce67f657b9a278e717c4f126261320767e2153d55240b150",
       "bytes": 7772
+    },
+    {
+      "file": "tests/test_ab.py",
+      "sha256": "0ad835c8c4a83d77a0f4fa326ec5f5c6242d16a20ca3a4b2d6a97ae03d5c7248",
+      "bytes": 3617
+    },
+    {
+      "file": "tests/test_report.py",
+      "sha256": "c7ead38f5cd73110a33ae6c580edc2484a62a2377239490d760e35957d77d8fa",
+      "bytes": 8779
+    },
+    {
+      "file": "tests/test_review.py",
+      "sha256": "09fa050ed273ed18c183ff4103c37052ef55e4ddfd5d34a074911bb044014c92",
+      "bytes": 4149
     }
   ]
 }
